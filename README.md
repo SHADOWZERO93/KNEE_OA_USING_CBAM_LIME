@@ -116,4 +116,4 @@ Either way, this produces a side-by-side figure: original image, LIME's model-ag
 - Ribeiro, Singh, Guestrin, 2016 — "Why Should I Trust You?": Explaining the Predictions of Any Classifier (LIME)
 - Kellgren & Lawrence, 1957 — Radiological Assessment of Osteo-Arthrosis
 
-[dd your license here, e.g. MIT]
+
